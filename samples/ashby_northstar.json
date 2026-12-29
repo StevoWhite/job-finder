@@ -1,0 +1,190 @@
+{
+  "jobs": [
+    {
+      "id": "n1",
+      "title": "Forward Deployed Engineer",
+      "jobUrl": "https://example.com/northstar/n1",
+      "location": "United States",
+      "secondaryLocations": [],
+      "workplaceType": "Remote",
+      "isRemote": true,
+      "isListed": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-22T00:00:00.000+00:00",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "United States"
+        }
+      },
+      "descriptionPlain": "Northstar AI\nRequirements:\n2+ years of experience writing code\nNice to have:\n5+ years of experience with Kubernetes",
+      "compensation": {
+        "compensationTiers": [
+          {
+            "components": [
+              {
+                "compensationType": "EquityCashValue",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 130000,
+                "maxValue": 170000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n2",
+      "title": "Technical Support Engineer",
+      "jobUrl": "https://example.com/northstar/n2",
+      "location": "United States",
+      "secondaryLocations": [],
+      "workplaceType": "Remote",
+      "isRemote": true,
+      "isListed": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-22T00:00:00.000+00:00",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "United States"
+        }
+      },
+      "descriptionPlain": "Help customers debug our APIs in Python.\n1+ years of support experience.",
+      "compensation": {
+        "compensationTiers": [
+          {
+            "components": [
+              {
+                "compensationType": "EquityCashValue",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 71000,
+                "maxValue": 88000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n3",
+      "title": "Machine Learning Engineer",
+      "jobUrl": "https://example.com/northstar/n3",
+      "location": "New York, NY",
+      "secondaryLocations": [],
+      "workplaceType": "Hybrid",
+      "isRemote": true,
+      "isListed": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-22T00:00:00.000+00:00",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "United States"
+        }
+      },
+      "descriptionPlain": "3+ years of experience.",
+      "compensation": {
+        "compensationTiers": [
+          {
+            "components": [
+              {
+                "compensationType": "EquityCashValue",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": null,
+                "maxValue": null
+              },
+              {
+                "compensationType": "Salary",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": 150000,
+                "maxValue": 200000
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n4",
+      "title": "Software Engineer",
+      "jobUrl": "https://example.com/northstar/n4",
+      "location": "United States",
+      "secondaryLocations": [],
+      "workplaceType": "Remote",
+      "isRemote": true,
+      "isListed": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-22T00:00:00.000+00:00",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "United States"
+        }
+      },
+      "descriptionPlain": "2+ years of experience.",
+      "compensation": {
+        "compensationTiers": [
+          {
+            "components": [
+              {
+                "compensationType": "EquityCashValue",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n5",
+      "title": "Data Engineer",
+      "jobUrl": "https://example.com/northstar/n5",
+      "location": "London, United Kingdom",
+      "secondaryLocations": [],
+      "workplaceType": "Remote",
+      "isRemote": true,
+      "isListed": true,
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-22T00:00:00.000+00:00",
+      "address": {
+        "postalAddress": {
+          "addressCountry": "United Kingdom"
+        }
+      },
+      "descriptionPlain": "2+ years of experience.",
+      "compensation": {
+        "compensationTiers": [
+          {
+            "components": [
+              {
+                "compensationType": "EquityCashValue",
+                "interval": "1 YEAR",
+                "currencyCode": "USD",
+                "minValue": null,
+                "maxValue": null
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

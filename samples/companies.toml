@@ -1,0 +1,12 @@
+# Made-up companies for "python -m jobfinder --sample".
+# closedco has no sample file on purpose, to show how a dead feed is handled.
+
+[greenhouse]
+peachtree = "Peachtree Labs"
+
+[lever]
+baybridge = "Baybridge Robotics"
+closedco = "Closed Company"
+
+[ashby]
+northstar = "Northstar AI"

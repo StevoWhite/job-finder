@@ -1,0 +1,107 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Software Engineer",
+      "absolute_url": "https://example.com/peachtree/1",
+      "location": {
+        "name": "Atlanta, Georgia"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;h3&gt;Requirements&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;2+ years of experience with Python&lt;/li&gt;&lt;li&gt;Bachelor&amp;rsquo;s degree or equivalent practical experience&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This is a hybrid role, three days a week in the office.&lt;/p&gt;&lt;div&gt;Salary Range&lt;/div&gt;&lt;div&gt;$95,000&amp;mdash;$120,000 USD&lt;/div&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 2,
+      "title": "Software Engineer",
+      "absolute_url": "https://example.com/peachtree/2",
+      "location": {
+        "name": "New York, NY"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;2+ years of experience with Python&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;This is a hybrid role.&lt;/p&gt;&lt;p&gt;Salary Range $110,000 - $140,000 USD&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 3,
+      "title": "Senior Data Engineer",
+      "absolute_url": "https://example.com/peachtree/3",
+      "location": {
+        "name": "Remote - US"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;8+ years of experience building data pipelines&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;$170,000 - $210,000 USD&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 4,
+      "title": "Help Desk Technician",
+      "absolute_url": "https://example.com/peachtree/4",
+      "location": {
+        "name": "Remote - US"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;1+ years of IT support experience&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Pay: $32.00 - $36.00 per hour&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 5,
+      "title": "Data Engineer",
+      "absolute_url": "https://example.com/peachtree/5",
+      "location": {
+        "name": "Remote - US"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;3-5 years of experience with SQL&lt;/li&gt;&lt;li&gt;Bachelor&#x27;s degree in Computer Science&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;$105,000 - $130,000 USD&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 6,
+      "title": "Support Engineer (Contract)",
+      "absolute_url": "https://example.com/peachtree/6",
+      "location": {
+        "name": "Remote - US"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;p&gt;Write Python scripts for customers. $90,000 - $100,000&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 7,
+      "title": "Marketing Manager",
+      "absolute_url": "https://example.com/peachtree/7",
+      "location": {
+        "name": "Atlanta, Georgia"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;p&gt;$90,000 - $110,000&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [],
+      "metadata": []
+    },
+    {
+      "id": 8,
+      "title": "Software Engineer, Platform",
+      "absolute_url": "https://example.com/peachtree/8",
+      "location": {
+        "name": "Hybrid"
+      },
+      "content": "&lt;p&gt;Peachtree Labs builds scheduling software.&lt;/p&gt;&lt;p&gt;1+ years of experience in Go.&lt;/p&gt;&lt;p&gt;$100,000 - $130,000 USD&lt;/p&gt;",
+      "first_published": "2026-12-20T09:00:00-05:00",
+      "offices": [
+        {
+          "name": "San Francisco"
+        },
+        {
+          "name": "London"
+        }
+      ],
+      "metadata": []
+    }
+  ]
+}

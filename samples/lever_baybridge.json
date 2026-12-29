@@ -1,0 +1,147 @@
+[
+  {
+    "id": "a1",
+    "text": "AI Engineer",
+    "hostedUrl": "https://example.com/baybridge/a1",
+    "createdAt": 1797700000000,
+    "workplaceType": "hybrid",
+    "country": "US",
+    "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+        "San Francisco, CA"
+      ],
+      "commitment": "Full-time"
+    },
+    "descriptionPlain": "Baybridge Robotics makes warehouse robots.",
+    "lists": [
+      {
+        "text": "What you bring",
+        "content": "<li>2 years of experience with Python</li>"
+      }
+    ],
+    "additionalPlain": "",
+    "salaryRange": {
+      "min": 140000,
+      "max": 180000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    }
+  },
+  {
+    "id": "a2",
+    "text": "Systems Administrator",
+    "hostedUrl": "https://example.com/baybridge/a2",
+    "createdAt": 1797700000000,
+    "workplaceType": "onsite",
+    "country": "US",
+    "categories": {
+      "location": "Hayward, CA",
+      "allLocations": [
+        "Hayward, CA"
+      ],
+      "commitment": "Full-time"
+    },
+    "descriptionPlain": "Baybridge Robotics makes warehouse robots.",
+    "lists": [
+      {
+        "text": "What you bring",
+        "content": "<li>2+ years of experience in IT</li>"
+      }
+    ],
+    "additionalPlain": "",
+    "salaryRange": {
+      "min": 80000,
+      "max": 95000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    }
+  },
+  {
+    "id": "a3",
+    "text": "IT Support Engineer",
+    "hostedUrl": "https://example.com/baybridge/a3",
+    "createdAt": 1797700000000,
+    "workplaceType": "remote",
+    "country": "US",
+    "categories": {
+      "location": "San Francisco, CA",
+      "allLocations": [
+        "San Francisco, CA"
+      ],
+      "commitment": "Full-time"
+    },
+    "descriptionPlain": "Baybridge Robotics makes warehouse robots.",
+    "lists": [
+      {
+        "text": "What you bring",
+        "content": "<li>1+ years of IT experience</li>"
+      }
+    ],
+    "additionalPlain": "",
+    "salaryRange": {
+      "min": 68000,
+      "max": 84000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    }
+  },
+  {
+    "id": "a4",
+    "text": "Solutions Engineer",
+    "hostedUrl": "https://example.com/baybridge/a4",
+    "createdAt": 1797700000000,
+    "workplaceType": "hybrid",
+    "country": "US",
+    "categories": {
+      "location": "Austin, TX",
+      "allLocations": [
+        "Austin, TX"
+      ],
+      "commitment": "Full-time"
+    },
+    "descriptionPlain": "Baybridge Robotics makes warehouse robots.",
+    "lists": [
+      {
+        "text": "What you bring",
+        "content": "<li>Python scripting</li>"
+      }
+    ],
+    "additionalPlain": "",
+    "salaryRange": {
+      "min": 100000,
+      "max": 120000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    }
+  },
+  {
+    "id": "a5",
+    "text": "Automation Engineer Intern",
+    "hostedUrl": "https://example.com/baybridge/a5",
+    "createdAt": 1797700000000,
+    "workplaceType": "onsite",
+    "country": "US",
+    "categories": {
+      "location": "San Jose, CA",
+      "allLocations": [
+        "San Jose, CA"
+      ],
+      "commitment": "Internship"
+    },
+    "descriptionPlain": "Baybridge Robotics makes warehouse robots.",
+    "lists": [
+      {
+        "text": "What you bring",
+        "content": "<li>Python</li>"
+      }
+    ],
+    "additionalPlain": "",
+    "salaryRange": {
+      "min": 80000,
+      "max": 90000,
+      "currency": "USD",
+      "interval": "per-year-salary"
+    }
+  }
+]
