@@ -1,0 +1,70 @@
+# Example rules. Each job is checked against these, so change them to match your own search.
+# Change a value, save, and run the finder again.
+#
+# In the title lists, "engineer + ai" matches titles with both words in any order.
+
+[pay]
+minimum = 80_000                # posted pay must start here or higher
+stepping_stone = 70_000         # lower minimum for a remote job you could keep after moving
+stepping_stone_ask = 65_000     # from here up to stepping_stone: ask
+
+[experience]
+max_years = 3                   # this many or fewer is fine
+ask_up_to_years = 5             # ask up to here, skip above it
+senior = ["senior", "sr", "sr.", "lead", "iii", "iv"]       # ask if the post gives no years
+too_senior = ["staff", "principal", "distinguished", "fellow", "architect"]     # skip
+
+[companies]
+ask_first = ["Example Corp"]     # always ask before applying to these
+
+[titles]
+top_priority = [
+    "software engineer", "software developer", "software development engineer", "software programmer",
+    "ai engineer", "ml engineer", "machine learning engineer", "data engineer", "analytics engineer",
+    "forward deployed", "research engineer", "research scientist + ai", "research scientist + machine learning",
+    "ai researcher", "applied ai", "applied scientist", "member of technical staff", "product engineer",
+    "backend engineer", "back end engineer", "back-end engineer", "backend developer",
+    "frontend engineer", "front end engineer", "front-end engineer", "frontend developer",
+    "full stack", "full-stack", "fullstack", "web developer", "python developer", "gameplay engineer",
+    "engineer + software", "engineer + backend", "engineer + machine learning", "engineer + ai", "engineer + ml",
+]
+strong_bridges = [      # these count only if the description mentions a code word
+    "solutions engineer", "support engineer", "implementation engineer", "integration engineer",
+    "integrations engineer", "automation engineer", "test engineer", "qa engineer", "sdet",
+    "quality assurance engineer", "engineer in test", "test automation", "developer support",
+    "devops", "site reliability", "sre", "cloud engineer", "platform engineer", "infrastructure engineer",
+    "systems engineer", "data analyst", "data scientist", "business intelligence",
+]
+pay_raise = [
+    "help desk", "helpdesk", "service desk", "desktop support", "desktop engineer", "it support",
+    "technical support", "tech support", "it technician", "support technician", "it specialist",
+    "it analyst", "it engineer", "it administrator", "it operations", "application support",
+    "applications support", "systems administrator", "system administrator", "sysadmin",
+    "network administrator", "network engineer", "endpoint engineer", "systems analyst",
+]
+step_up = [             # pay raise titles that are clearly a step up
+    "engineer", "administrator", "sysadmin", "analyst", "senior", "lead", "ii", "iii", "tier 2", "tier 3",
+    "level 2", "level 3", "l2", "l3",
+]
+code_words = [
+    "python", "java", "javascript", "typescript", "c++", "c#", "golang", "ruby", "rust", "sql", "bash",
+    "powershell", "coding", "scripting", "scripts", "write code", "writing code", "programming", "apis",
+]
+management = ["manager", "director", "head", "vp", "vice president", "chief", "recruiter", "specialist sales"]
+never = [
+    "electrical", "mechanical", "hardware", "manufacturing", "civil", "structural", "optical", "rf",
+    "facilities", "account executive", "counsel", "recruiter",
+]
+
+[places]
+atlanta = [
+    "atlanta", "alpharetta", "sandy springs", "marietta", "roswell", "duluth", "norcross", "peachtree corners",
+    "johns creek", "dunwoody", "kennesaw", "smyrna", "decatur", "buford", "gainesville", "lawrenceville",
+    "suwanee", "cumming", "brookhaven", "chamblee",
+]
+bay_area = [
+    "san francisco", "sf", "bay area", "oakland", "berkeley", "emeryville", "san jose", "palo alto",
+    "mountain view", "sunnyvale", "santa clara", "cupertino", "menlo park", "redwood city", "san mateo",
+    "foster city", "burlingame", "san bruno", "san carlos", "fremont", "hayward", "milpitas", "pleasanton",
+    "livermore", "walnut creek", "san ramon", "alameda", "los gatos", "silicon valley",
+]
